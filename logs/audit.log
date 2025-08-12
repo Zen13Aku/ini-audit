@@ -1,0 +1,7 @@
+2025-08-12 12:26:56,426 [INFO] Старт приложения
+2025-08-12 12:26:56,508 [WARNING] INI не найден: ini_files\gtd_3_2.ini
+2025-08-12 12:26:58,034 [WARNING] INI не найден: ini_files\Gt.ini
+2025-08-12 12:26:58,133 [WARNING] Некорректный INI ini_files\profiles.ini (utf-8): Source contains parsing errors: '<string>'
+	[line  3]: 'artdb_gtd_kvc\r\n'
+	[line  4]: 'artdb_gtd_kvc\r\n'
+2025-08-12 12:26:58,226 [INFO] Завершение приложения
